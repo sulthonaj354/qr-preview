@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scan QR Pembayaran</title>
+
+  <!-- ===== Open Graph (WhatsApp akan baca ini) ===== -->
+  <meta property="og:title" content="Scan QR Pembayaran">
+  <meta property="og:description" content="Klik untuk memperbesar atau langsung scan.">
+  <!-- GANTI URL DI BAWAH dengan URL publik gambar QR kamu -->
+  <meta property="og:image" content="https://res.cloudinary.com/drmcyhxyo/image/upload/v1759639833/Tambahkan_judul_lupxlv.png">
+  <!-- Opsional tapi membantu -->
+  <meta property="og:type" content="website">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="1200">
+
+  <!-- ===== Twitter Card (cadangan) ===== -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scan QR Pembayaran">
+  <meta name="twitter:description" content="Klik untuk memperbesar atau langsung scan.">
+  <meta name="twitter:image" content="https://res.cloudinary.com/drmcyhxyo/image/upload/v1759639833/Tambahkan_judul_lupxlv.png">
+
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Noto Sans, "Apple Color Emoji", "Segoe UI Emoji";
+      display: grid;
+      place-items: center;
+      min-height: 100dvh;
+      padding: 24px;
+      background: #0b0b0c;
+      color: #e9eaee;
+    }
+    .card {
+      width: min(92vw, 680px);
+      background: #111216;
+      border: 1px solid #26272b;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.35);
+    }
+    .card h1{
+      font-size: 20px;
+      margin: 0 0 8px;
+    }
+    .card p{
+      opacity: .85;
+      margin: 0 0 16px;
+    }
+    .qr{
+      width: 100%;
+      aspect-ratio: 1/1;
+      display: block;
+      border-radius: 12px;
+      background: #fff;
+      object-fit: contain;
+    }
+    .note{
+      font-size: 13px; opacity: .7; margin-top: 12px
+    }
+    .btn{
+      display: inline-block;
+      margin-top: 16px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid #2a2b30;
+      text-decoration: none;
+      color: inherit;
+      background: #181a20;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Scan QR Pembayaran</h1>
+    <p>Kalau preview WhatsApp belum keluar, kamu tetap bisa lihat QR di bawah ini.</p>
+    <!-- GANTI src DI BAWAH dengan URL publik gambar QR kamu (sama seperti og:image di atas) -->
+    <img class="qr" src="https://res.cloudinary.com/drmcyhxyo/image/upload/v1759639833/Tambahkan_judul_lupxlv.png" alt="QR Pembayaran">
+    <p class="note">Tip: tekan & tahan gambar untuk simpan/zoom.</p>
+    <a class="btn" href="https://res.cloudinary.com/drmcyhxyo/image/upload/v1759639833/Tambahkan_judul_lupxlv.png" target="_blank" rel="noopener">Buka Gambar Penuh</a>
+  </main>
+</body>
+</html>
